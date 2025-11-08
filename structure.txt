@@ -1,0 +1,31 @@
+SmartLearn/
+│
+├── app.js
+├── package.json
+│
+├── data/
+│   ├── courses.json
+│   └── instructors.json
+│
+├── public/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── main.js
+│   └── images/
+│
+└── views/
+    ├── partials/
+    │   ├── header.ejs
+    │   └── footer.ejs
+    ├── index.ejs
+    ├── courses.ejs
+    ├── course-details.ejs
+    ├── instructors.ejs
+    ├── instructor-details.ejs
+    ├── about.ejs
+    ├── contact.ejs
+    ├── testimonials.ejs
+    ├── faq.ejs
+    ├── auth.ejs
+    └── dashboard.ejs

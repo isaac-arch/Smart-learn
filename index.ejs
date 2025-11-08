@@ -1,0 +1,18 @@
+<%- include('partials/header') %>
+<section>
+  <h2>Welcome to SmartLearn</h2>
+  <p>Empowering you with digital skills for the future</p>
+
+  <h3>Popular Courses</h3>
+  <div style="display:flex; flex-wrap:wrap;">
+    <% courses.forEach(course => { %>
+      <div class="course-card">
+        <img src="/images/<%= course.img %>" width="200" />
+        <h4><%= course.title %></h4>
+        <p><%= course.desc %></p>
+        <a href="/course/<%= course.id %>"><button>View Details</button></a>
+      </div>
+    <% }) %>
+  </div>
+</section>
+<%- include('partials/footer') %>
